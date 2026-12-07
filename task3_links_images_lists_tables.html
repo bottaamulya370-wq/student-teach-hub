@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3 - Links, Images, Lists and Tables</title>
+</head>
+<body>
+    <h1>Learning Resources</h1>
+
+    <h2>Hyperlinks</h2>
+    <p><a href="#courses">Go to the course list on this page</a></p>
+    <p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">Learn HTML on MDN (external link)</a></p>
+
+    <h2>Image with Alternative Text</h2>
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+         alt="Student working on a laptop at a desk" width="400">
+
+    <h2 id="courses">Ordered List - Learning Steps</h2>
+    <ol>
+        <li>Learn HTML structure</li>
+        <li>Practice common HTML elements</li>
+        <li>Build a webpage</li>
+    </ol>
+
+    <h2>Unordered List - Web Technologies</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <h2>Nested List - Development Roadmap</h2>
+    <ul>
+        <li>Frontend
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+        </li>
+        <li>Backend
+            <ul>
+                <li>Python</li>
+                <li>Databases</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h2>Course Table</h2>
+    <table border="1">
+        <caption>Sample Web Development Courses</caption>
+        <thead>
+            <tr>
+                <th scope="col">Course ID</th>
+                <th scope="col">Course Name</th>
+                <th scope="col">Duration</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>WD01</td>
+                <td>HTML Fundamentals</td>
+                <td>1 Week</td>
+            </tr>
+            <tr>
+                <td>WD02</td>
+                <td>CSS Basics</td>
+                <td>1 Week</td>
+            </tr>
+            <tr>
+                <td>WD03</td>
+                <td>JavaScript Basics</td>
+                <td>2 Weeks</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

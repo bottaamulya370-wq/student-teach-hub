@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Tech Hub</title>
+</head>
+<body>
+    <header>
+        <h1>Student Tech Hub</h1>
+        <p><strong>Explore technology. Build skills. Create your future.</strong></p>
+        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80"
+             alt="Students collaborating around a table" width="500">
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#about">About</a> |
+        <a href="#learning">Learning Paths</a> |
+        <a href="#schedule">Schedule</a> |
+        <a href="#register">Register</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>Welcome to Student Tech Hub</h2>
+            <p>Student Tech Hub is a learning community for students who want to develop practical skills in technology.</p>
+            <p>Our goal is to turn <em>curiosity into creativity</em> and ideas into working projects.</p>
+            <p>Visit <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN Web Docs</a> to explore HTML documentation.</p>
+        </section>
+
+        <section id="learning">
+            <h2>Our Learning Paths</h2>
+            <h3>Recommended Learning Order</h3>
+            <ol>
+                <li>Build a foundation in HTML</li>
+                <li>Learn CSS for page presentation</li>
+                <li>Practice JavaScript fundamentals</li>
+                <li>Create and publish a project</li>
+            </ol>
+
+            <h3>Technology Areas</h3>
+            <ul>
+                <li>Web Development
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </li>
+                <li>Programming
+                    <ul>
+                        <li>Python</li>
+                        <li>Java</li>
+                    </ul>
+                </li>
+                <li>Emerging Technologies
+                    <ul>
+                        <li>Artificial Intelligence</li>
+                        <li>Internet of Things</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <section id="schedule">
+            <h2>Weekly Workshop Schedule</h2>
+            <table border="1">
+                <caption>Sample Student Tech Hub Sessions</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Day</th>
+                        <th scope="col">Topic</th>
+                        <th scope="col">Duration</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>HTML Fundamentals</td>
+                        <td>1 Hour</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>Problem Solving</td>
+                        <td>1 Hour</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>Mini Project Discussion</td>
+                        <td>1.5 Hours</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="register">
+            <h2>Join the Learning Community</h2>
+            <p>Complete this sample registration form to express your interest.</p>
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Registration Details</legend>
+
+                    <label for="student-name">Full Name:</label><br>
+                    <input type="text" id="student-name" name="student_name" required><br><br>
+
+                    <label for="student-email">Email:</label><br>
+                    <input type="email" id="student-email" name="email" required><br><br>
+
+                    <label for="student-phone">Phone Number:</label><br>
+                    <input type="tel" id="student-phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number"><br><br>
+
+                    <label for="student-dob">Date of Birth:</label><br>
+                    <input type="date" id="student-dob" name="date_of_birth"><br><br>
+
+                    <span>Gender:</span><br>
+                    <input type="radio" id="gender-female" name="gender" value="Female">
+                    <label for="gender-female">Female</label>
+                    <input type="radio" id="gender-male" name="gender" value="Male">
+                    <label for="gender-male">Male</label>
+                    <input type="radio" id="gender-other" name="gender" value="Other">
+                    <label for="gender-other">Other</label><br><br>
+
+                    <label for="path">Preferred Learning Path:</label><br>
+                    <select id="path" name="learning_path" required>
+                        <option value="">-- Choose a path --</option>
+                        <option value="Web Development">Web Development</option>
+                        <option value="Programming">Programming</option>
+                        <option value="Artificial Intelligence">Artificial Intelligence</option>
+                        <option value="IoT">Internet of Things</option>
+                    </select><br><br>
+
+                    <span>Topics you are interested in:</span><br>
+                    <input type="checkbox" id="interest-html" name="interests" value="HTML">
+                    <label for="interest-html">HTML</label><br>
+                    <input type="checkbox" id="interest-python" name="interests" value="Python">
+                    <label for="interest-python">Python</label><br>
+                    <input type="checkbox" id="interest-ai" name="interests" value="AI">
+                    <label for="interest-ai">Artificial Intelligence</label><br><br>
+
+                    <label for="message">Why would you like to join?</label><br>
+                    <textarea id="message" name="message" rows="4" cols="40"></textarea><br><br>
+
+                    <button type="submit">Send Registration</button>
+                    <button type="reset">Clear Form</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <h2>Contact</h2>
+        <p>Email: studenttechhub@example.com</p>
+        <p>&copy; 2026 Student Tech Hub. Created as an HTML fundamentals mini project.</p>
+    </footer>
+</body>
+</html>
